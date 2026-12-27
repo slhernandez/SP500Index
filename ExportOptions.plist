@@ -13,9 +13,9 @@
     <key>provisioningProfiles</key>
     <dict>
         <key>com.steveh.SP500Index</key>
-        <string>42252596-64f8-461a-87a3-27549e59d430</string>
+        <string>SP500Index Developer ID 2028</string>
         <key>com.steveh.SP500Index.SP500Widget</key>
-        <string>a2636c18-c3fe-49c7-844c-56d3f68df95c</string>
+        <string>SP500Widget Developer ID 2028</string>
     </dict>
 </dict>
 </plist>
